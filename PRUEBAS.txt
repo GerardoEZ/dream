@@ -1,0 +1,7 @@
+DREAMSCAPE v1.2 — PORTAL JOURNEY
+- Sintaxis JavaScript: todos los archivos aprobados con Node --check.
+- Chromium, modo Canvas 2D, preferencia del sistema de movimiento reducido: el ajuste cinematic conserva el viaje completo.
+- Primer viaje: fotogramas del canvas distintos en dos momentos, escena de origen antes del punto medio y destino después; finalización comprobada.
+- Recorrido de los cinco escenarios, nueve acciones con espera de animación, desbloqueos, carta, descarga PNG y reinicio: aprobados en Chromium (recursos integrados).
+- Se conservan las fotografías y configuración de v1.1; no se han vuelto a verificar todos los casos de fotos y móviles en v1.2.
+- Pendiente: WebGL 2 real, compilación efectiva del shader modificado en GPU, audio audible, FPS y apertura file://. El navegador de prueba bloquea WebGL y file://; la biblioteca GLES independiente tampoco está disponible.

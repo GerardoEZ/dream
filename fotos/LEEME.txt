@@ -1,0 +1,1 @@
+Coloca aquí tus fotos JPG, PNG o WEBP. Escribe su ruta en PERSONALIZAR.js.
